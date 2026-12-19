@@ -4,6 +4,6 @@ metadata:
   name: victorialogs
   namespace: monitoring
 data:
-  retentionPeriod: "5d"
+  retentionPeriod: "90d"
   storageDataPath: "/victorialogs"
   retentionDiskSpaceUsage: "10Gi"
